@@ -10,9 +10,13 @@
 
 **12 AI AFTERMATH SCENARIOS** By Max Tegmark**: 
 
-* Organizing question: "Will humans and AI live together peacefully or will AI take over?" Excerpted from [https://futureoflife.org/ai-aftermath-scenarios/](https://futureoflife.org/ai-aftermath-scenarios/): In his new book, Life 3.0: Being Human in the Age of Artificial Intelligence, Max Tegmark details 12 possible scenarios for humanity’s future, depending on how AI is created and evolves. Here is a quick cheatsheet of these options 
+Organizing question: "Will humans and AI live together peacefully or will AI take over?" Excerpted from [https://futureoflife.org/ai-aftermath-scenarios/](https://futureoflife.org/ai-aftermath-scenarios/): In his new book, Life 3.0: Being Human in the Age of Artificial Intelligence, Max Tegmark details 12 possible scenarios for humanity’s future, depending on how AI is created and evolves. Here is a quick cheatsheet of these options 
 
-LIBERTARIAN UTOPIA	Humans, cyborgs, uploads and superintelligences coexist peacefully thanks to property rights.
+| Scenario Name | Scenario Blurb |
+| - | - |
+| LIBERTARIAN UTOPIA |	Humans, cyborgs, uploads and superintelligences coexist peacefully thanks to property rights. |
+
+
 
 BENEVOLENT DICTATOR	Everybody knows that the AI runs society and enforces strict rules, but most people view this as a good thing.
 
