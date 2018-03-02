@@ -18,13 +18,13 @@ Organizing question: "Will humans and AI live together peacefully or will AI tak
 
 
 
-BENEVOLENT DICTATOR	Everybody knows that the AI runs society and enforces strict rules, but most people view this as a good thing.
+| BENEVOLENT DICTATOR | 	Everybody knows that the AI runs society and enforces strict rules, but most people view this as a good thing. | 
 
-EGALITARIAN UTOPIA	Humans, cyborgs and uploads coexist peacefully thanks to property abolition and guaranteed income.
+ | EGALITARIAN UTOPIA	 | Humans, cyborgs and uploads coexist peacefully thanks to property abolition and guaranteed income. | 
 
-GATEKEEPER - A superintelligent AI is created with the goal of interfering as little as necessary to prevent the creation of another superintelligence. As a result, helper robots with slightly subhuman intelligence abound, and human-machine cyborgs exist, but technological progress is forever stymied.
+ | GATEKEEPER  |  A superintelligent AI is created with the goal of interfering as little as necessary to prevent the creation of another superintelligence. As a result, helper robots with slightly subhuman intelligence abound, and human-machine cyborgs exist, but technological progress is forever stymied. | 
 
-PROTECTOR GOD - Essentially omniscient and omnipotent AI maximizes human happiness by intervening only in ways that preserve our feeling of control of our own destiny and hides well enough that many humans even doubt the AI’s existence.
+ | PROTECTOR GOD  |  Essentially omniscient and omnipotent AI maximizes human happiness by intervening only in ways that preserve our feeling of control of our own destiny and hides well enough that many humans even doubt the AI’s existence. | 
 
 ENSLAVED GOD - A superintelligent AI is confined by humans, who use it to produce unimaginable technology and wealth that can be used for good or bad depending on the human controllers.
 
