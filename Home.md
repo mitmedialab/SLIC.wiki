@@ -6,7 +6,7 @@
 
 * More to follow!
 
-## Scenario-based evaluation of AI issues/options/opportunities
+## Scenario Based Assessment of AI Issues/Options/Priorities/Opportunities
 
 **12 AI AFTERMATH SCENARIOS** By Max Tegmark**: 
 
