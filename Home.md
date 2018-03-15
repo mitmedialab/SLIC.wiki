@@ -6,12 +6,9 @@
 
 # Identity related technologies
 
-
 ## uPort Hackathon Developer Resources
 
-
-I. Developer Documentation
-==========================
+### I. Developer Documentation
 
 uPort Platform Specs: [https://github.com/uport-project/specs](https://www.google.com/url?q=https://github.com/uport-project/specs&sa=D&ust=1521147085728000&usg=AFQjCNHny9MAIzGzB6HPAozQ2KIf6IKYcQ)
 
@@ -23,8 +20,7 @@ API Reference: [developer.uport.me/apidocs.html](https://www.google.com/url?q=ht
 
 User Flow Diagrams: [slides here](https://www.google.com/url?q=https://docs.google.com/presentation/d/1JaPVQwcAeQ6duclJbxsq6cHRP3UX-nWOLMGgtRKkDGY/edit%23slide%3Did.p&sa=D&ust=1521147085730000&usg=AFQjCNGR2FqjOTfe412BxuP2yoM_yZDdLA)
 
-II. Useful Tools & Demos
-========================
+### II. Useful Tools & Demos
 
 Ticket Demo
 
@@ -68,8 +64,7 @@ uPort JS Tutorial
 
 A tutorial to walk through creating, sending and requesting credentials to/from your users. Walks through creating an attestation on an application server and presenting that credential to your user to store in their uPort application. Then, demonstrates how to request specific credentials from your user’s set of data.
 
-III. Use Cases & Features
-=========================
+### III. Use Cases & Features
 
 Here are a few of the uPort platform's core features for developers to leverage:
 
