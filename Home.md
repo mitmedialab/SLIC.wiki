@@ -10,7 +10,7 @@
 
 * For up to date information from the uPort team, see: [https://docs.google.com/document/d/1irukr4JpQmvWbguK7eQAg_DbpBbFxRIFNqfsLHwzTFE/edit#](https://docs.google.com/document/d/1irukr4JpQmvWbguK7eQAg_DbpBbFxRIFNqfsLHwzTFE/edit#)
 
-* Special video tutorial for participants in the Computational Law + Blockchain Festival: [https://youtu.be/h7J-SYUOqeA](https://youtu.be/h7J-SYUOqeA)
+* **Special video tutorial** for participants in the Computational Law + Blockchain Festival: [https://youtu.be/h7J-SYUOqeA](https://youtu.be/h7J-SYUOqeA)
 
 ### I. Developer Documentation
 
