@@ -10,6 +10,8 @@
 
 * For up to date information from the uPort team, see: [https://docs.google.com/document/d/1irukr4JpQmvWbguK7eQAg_DbpBbFxRIFNqfsLHwzTFE/edit#](https://docs.google.com/document/d/1irukr4JpQmvWbguK7eQAg_DbpBbFxRIFNqfsLHwzTFE/edit#)
 
+* Special video tutorial for participants in the Computational Law + Blockchain Festival: [https://youtu.be/h7J-SYUOqeA](https://youtu.be/h7J-SYUOqeA)
+
 ### I. Developer Documentation
 
 uPort Platform Specs: [https://github.com/uport-project/specs](https://www.google.com/url?q=https://github.com/uport-project/specs&sa=D&ust=1521147085728000&usg=AFQjCNHny9MAIzGzB6HPAozQ2KIf6IKYcQ)
